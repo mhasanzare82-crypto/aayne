@@ -1,19 +1,16 @@
-# EXM1
+# آینه (Aayne)
 
-A new Flutter project created with FlutLab - https://flutlab.io
+یک آینه ساده اندرویدی با تصویر زنده دوربین جلو.
 
-## Getting Started
+## امکانات
+- نمایش زنده دوربین سلفی
+- تنظیم مستقل عرض و ارتفاع تصویر از ۵۰٪ تا ۱۵۰٪
+- ذخیره خودکار آخرین تنظیمات
+- حالت تمام‌صفحه و امکان مخفی‌کردن کنترل‌ها
+- بازنشانی سریع اندازه تصویر
 
-A few resources to get you started if this is your first Flutter project:
+## ساخت APK
+از GitHub Actions، گردش‌کار **Android APK** را اجرا کنید. فایل خروجی با نام `ayne-mirror-release-apk` در بخش Artifacts قرار می‌گیرد.
 
-- https://flutter.dev/docs/get-started/codelab
-- https://flutter.dev/docs/cookbook
-
-For help getting started with Flutter, view our
-https://flutter.dev/docs, which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
-
-## Getting Started: FlutLab - Flutter Online IDE
-
-- How to use FlutLab? Please, view our https://flutlab.io/docs
-- Join the discussion and conversation on https://flutlab.io/residents
+## مجوزها
+برنامه فقط برای نمایش تصویر آینه به مجوز دوربین نیاز دارد و ضبط صدا انجام نمی‌دهد.
